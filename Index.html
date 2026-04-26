@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dev web projeto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1 class="centro">JOJO'S BIZZARRE ADVENTURE</h1>
+            <h2 class="centro">"Giorno farmando aura depois de se tornar o chefe da Máfia Italiana</h2>
+        </div>
+        
+    </header>
+    <main>
+        <div>
+            <img src="https://i.pinimg.com/originals/1c/df/f6/1cdff6e2290eef4b725c4b596e2b5059.gif" alt="" class="foto-1">
+            <button type="button" class="btn btn-primary btn-lg" onclick="tocarMusica()">Alexa ligar "Aura farm"</button>
+            <audio id="player">
+                
+                <source src="Gucci Mane, Bruno Mars, Kodak Black - Wake Up in The Sky [Official Music Video].mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </main>
+    <footer>
+        <div class="butão">
+            <button onclick="mostrarImagem()">Não estranhe</button>
+            <button onclick="toggleImagem()">esconder imagem</button>
+            <br>
+            <img id="minhaImagem" src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyeXF5aDZmODZpdHEwc2IwazlpbnZtOWFvZ2F2anU2ZWdsNmx0NGtmbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1oTiJoGZkPfIPcE83O/giphy.gif" class="foto-3" style="display:none;">
+            <p class="seila">Afinal tem bizzarro no nome</p>
+            <script src="script.js"></script>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+.foto-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+.centro {
+  text-align: center;
+  color: rgb(214, 193, 0);
+}
+.foto-2 {
+  width: 400px;
+  height: auto;
+  padding-top: 15px;
+  padding-right: 20px;
+}
+.butão {
+  text-align: center;
+}
+header {
+    background-color: rgb(94, 94, 94);       
+}
+main {
+  background-color: rgb(31, 31, 31);
+
+}
+footer {
+    background-color: rgb(94, 94, 94);       
+}
+.seila{
+  color: white;
+}
+
